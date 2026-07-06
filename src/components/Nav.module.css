@@ -1,0 +1,64 @@
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 3rem;
+  background: var(--bg);
+  border-bottom: 1px solid rgba(26,22,20,0.08);
+  opacity: 0;
+  transform: translateY(-100%);
+  animation: slideDown 0.5s ease 0.2s forwards;
+}
+
+@keyframes slideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.logo span { color: var(--accent); }
+
+.links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.links a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: color 0.2s;
+}
+
+.links a:hover { color: var(--ink); }
+
+.cta {
+  background: var(--accent);
+  color: #fff !important;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2px;
+}
+
+.cta:hover { background: var(--accent2) !important; }
+
+@media (max-width: 900px) {
+  .nav { padding: 1rem 1.5rem; }
+  .links { display: none; }
+}

@@ -1,0 +1,25 @@
+.footer {
+  background: var(--ink2);
+  padding: 2rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.logo span { color: var(--accent); }
+
+.copy {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .footer { padding: 1.5rem; flex-direction: column; gap: 0.5rem; text-align: center; }
+}
