@@ -61,7 +61,7 @@ export default function Hero() {
 
         <div className={styles.actions}>
           <a href="#projects" className={styles.btnPrimary}>See my work</a>
-          <a href="mailto:drishtagrover13781@gmail.com" className={styles.btnGhost}>Get in touch →</a>
+          <a href="#contact" className={styles.btnGhost}>Get in touch →</a>
         </div>
       </div>
 

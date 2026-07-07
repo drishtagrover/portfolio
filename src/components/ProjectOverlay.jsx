@@ -33,6 +33,9 @@ export default function ProjectOverlay({ project, onClose }) {
             <span className={styles.stackTag} key={s}>{s}</span>
           ))}
         </div>
+        {project.hook && (
+          <div className={styles.hook}>{project.hook}</div>
+        )}
       </div>
 
       {project.screenshots && project.screenshots.length > 0 && (

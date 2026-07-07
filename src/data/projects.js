@@ -9,6 +9,7 @@ export const projects = [
     eyebrow: 'Machine Learning · Financial AI · Python',
     tagline: 'A full-stack AI system that analyzes 16 quarters of financial data and macroeconomic indicators to predict next-quarter corporate risk  with a hybrid BiLSTM model at its core.',
     stack: ['Python', 'Streamlit', 'BiLSTM', 'Agglomerative Clustering', 'Pandas', 'NumPy', 'Scikit-learn'],
+    hook: 'Upload 16 quarters of data and get a risk forecast in seconds — no spreadsheets, no guesswork.',
     problem: {
       title: 'Corporate treasury teams flying blind',
       body: 'Finance teams managing corporate liquidity often rely on lagging indicators and manual spreadsheet analysis. Predicting next-quarter risk requires correlating dozens of macroeconomic signals with internal financial data - a task too slow and error-prone by hand.',
@@ -49,6 +50,7 @@ export const projects = [
     eyebrow: 'Full Stack - SaaS Tool - React + Django',
     tagline: 'A complete invoice management platform with template selection, live PDF preview, cloud storage, JWT auth, and automated email delivery - built for freelancers and small businesses.',
     stack: ['React.js', 'Django', 'PostgreSQL', 'JWT Auth', 'Cloud Storage', 'Email Automation'],
+    hook: 'Pick a template, preview live, hit send — the PDF lands in your client\'s inbox automatically.',
     problem: {
       title: 'Invoicing is broken for freelancers',
       body: 'Most freelancers either use clunky Word templates or pay for bloated SaaS tools. GenInvoice was built to hit the sweet spot: professional-looking invoices with zero friction, delivered to clients automatically.',
@@ -86,6 +88,7 @@ export const projects = [
     eyebrow: 'Frontend · Animation · React',
     tagline: 'A polished, animated marketing site for a tuition agency: built with scroll-triggered reveals, interactive transitions, and a design-first approach that makes online teaching feel premium.',
     stack: ['React', 'Tailwind CSS', 'Framer Motion'],
+    hook: 'Every scroll reveals something new — Framer Motion choreography that makes a tuition site feel premium.',
     problem: {
       title: 'Make online tutoring feel exciting',
       body: 'Tuition websites tend to be generic and uninspiring. The goal was to create something that felt energetic and trustworthy: where every scroll felt intentional. Framer Motion gave the control to orchestrate exactly when and how each element appeared.',
@@ -120,6 +123,7 @@ export const projects = [
     eyebrow: 'Full Stack · Civic Tech · React + Node',
     tagline: 'A full-stack application to manage blood stock levels, donor registrations, and emergency requests: designed for real hospitals and blood banks.',
     stack: ['React', 'Node.js', 'Express.js', 'MySQL'],
+    hook: 'From donor registration to emergency request matching — one dashboard connects the entire blood supply chain.',
     problem: {
       title: 'A real-world civic tool',
       body: 'Blood bank management in smaller hospitals is often manual: stock levels tracked in registers, requests managed by phone. This system digitizes the full workflow: from donor registration to stock-level alerts to emergency request matching.',
@@ -159,6 +163,7 @@ export const projects = [
     eyebrow: 'NLP · Deep Learning · HuggingFace',
     tagline: 'Fine-tuned a pre-trained BERT model using PyTorch and HuggingFace Transformers to detect sarcasm in text: achieving a 15% accuracy boost over the baseline.',
     stack: ['PyTorch', 'BERT', 'HuggingFace Transformers', 'Python', 'NLP'],
+    hook: 'A BERT model that catches what sentiment analysis misses — sarcasm, irony, and tone.',
     problem: {
       title: 'The hardest problem in NLP',
       body: 'Sarcasm is context-dependent, culturally nuanced, and often relies on what\'s not said. Sentiment analysis tools routinely misclassify it: a sarcastic "Oh great, another meeting" reads as positive without context. BERT\'s bidirectional attention made it uniquely suited for this task.',
