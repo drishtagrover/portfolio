@@ -3,6 +3,18 @@
   padding: 6rem 3rem;
 }
 
+@media (max-width: 1024px) {
+  .experience {
+    padding: 4rem 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience {
+    padding: 3rem 1rem;
+  }
+}
+
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 0.82rem;
@@ -40,12 +52,30 @@
   margin-top: 3rem;
 }
 
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* --- Flip card shell --- */
 
 .card {
   perspective: 1200px;
   height: 360px;
   cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .card {
+    height: 320px;
+  }
 }
 
 .cardInner {
